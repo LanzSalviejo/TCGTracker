@@ -25,7 +25,10 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:hint="Enter card name..."
-            android:inputType="text" />
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:maxLines="1"
+            android:singleLine="true" />
 
         <Button
             android:id="@+id/btnSearch"
